@@ -672,6 +672,91 @@
     </div>
 
     <div class="blog-grid">
+
+      <article class="post">
+        <button class="post-btn" type="button" aria-expanded="false">
+          <span class="post-cover" style="display:flex"><span class="cat">Radar de IA · Anthropic</span><span class="big">Retenção 30d</span></span>
+          <span class="post-main" style="display:block">
+            <span class="post-meta" style="display:block">30/12/2026 · Leitura de 3 min</span>
+            <h3>Opus 5.6 guarda os dados por 30 dias: o zero data retention deixou de ser automático</h3>
+            <span class="excerpt">O modelo mais capaz da Anthropic entrou na categoria de modelos cobertos: prompts e respostas ficam retidos por 30 dias, salvo elegibilidade confirmada.</span>
+            <span class="more">Ler o texto <span class="arrow" aria-hidden="true">+</span></span>
+          </span>
+        </button>
+        <div class="post-body" hidden>
+          <blockquote>A Anthropic classificou o Claude Opus 5.6 como modelo coberto (“Covered Model”), categoria em que prompts e respostas são retidos por 30 dias para monitoramento de segurança, em todas as plataformas onde o modelo é oferecido. A regra atinge quem tinha zero data retention (ZDR): o acordo antigo não cobre o Opus 5.6 automaticamente — a empresa precisa ter a elegibilidade confirmada para manter o ZDR, restrito a uso interno e a produtos cujos usuários não podem promptar o Claude diretamente. Sem retenção ligada e sem elegibilidade confirmada, os pedidos ao Opus 5.6 retornam erro; quem não aceita a janela de 30 dias pode ficar no Opus 5.5, que mantém o ZDR. Segundo a Anthropic, o motivo é que certos ataques só aparecem no conjunto de muitos pedidos, e os dados são apagados após 30 dias, salvo sinalização de segurança ou exigência legal. A cobertura do tema foi revisada em 30/12 para refletir o esclarecimento da empresa.</blockquote>
+          <p><b>Minha leitura:</b> trocar de modelo virou decisão de governança de dados, não só de qualidade e preço. Para agente corporativo que lê documento sensível, a pergunta “qual modelo?” agora vem junto com “o que fica guardado, por quanto tempo e quem pode ver?”. Quem vende IA para empresa precisa colocar retenção, elegibilidade e plano B (modelo anterior) na proposta — antes de o cliente descobrir pelo erro na API.</p>
+          <p class="src">Fonte: Anthropic, “Data retention practices for Covered Models”, página oficial atualizada em 21/12/2026, com cobertura revisada em 30/12/2026 — <a href="https://privacy.claude.com/en/articles/15425996-data-retention-practices-for-covered-models" target="_blank" rel="noopener noreferrer">privacy.claude.com ↗</a></p>
+        </div>
+      </article>
+
+      <article class="post">
+        <button class="post-btn" type="button" aria-expanded="false">
+          <span class="post-cover dark" style="display:flex"><span class="cat">Radar de IA · Huawei</span><span class="big">AgentArts</span></span>
+          <span class="post-main" style="display:block">
+            <span class="post-meta" style="display:block">30/12/2026 · Leitura de 3 min</span>
+            <h3>AgentArts sai da China: plataforma de agentes vira produto comercial</h3>
+            <span class="excerpt">A Huawei colocou a plataforma de agentes à venda fora da China, com catálogo de componentes prontos e agente de segurança em beta aberto.</span>
+            <span class="more">Ler o texto <span class="arrow" aria-hidden="true">+</span></span>
+          </span>
+        </button>
+        <div class="post-body" hidden>
+          <blockquote>A plataforma de agentes AgentArts, da Huawei Cloud, ficou comercialmente disponível fora da China em 30/12, data anunciada em 10/12 no evento INSPIRE APAC, em Singapura. Segundo a Huawei, o AgentArts e sua edição aberta, openJiuwen, somam mais de 5 mil componentes gerais e mais de mil específicos por setor, para as equipes começarem de peças prontas em vez de uma página em branco. No mesmo dia, o agente de segurança Panshi entrou em beta aberto global; o agente de programação CodeArts, com 16 agentes especializados, e a bancada de escritório OfficeAce chegam em 30/01/2027. A cobertura não traz preços nem clientes nomeados.</blockquote>
+          <p><b>Minha leitura:</b> o mercado de agentes corporativos está virando prateleira: plataforma, catálogo de componentes e agentes prontos por função. Para quem constrói produto de IA, isso muda o comparativo — o cliente vai perguntar por que montar do zero se já existe peça pronta. A resposta precisa ser onde o catálogo não chega: dado da empresa, regra do processo e controle de quem aprova cada ação.</p>
+          <p class="src">Fonte: cobertura do lançamento comercial do AgentArts fora da China, Operator Insider, 30/12/2026 — <a href="https://operatorinsider.com/story/huawei-takes-its-agentarts-platform-commercial-outside-china" target="_blank" rel="noopener noreferrer">operatorinsider.com ↗</a></p>
+        </div>
+      </article>
+
+      <article class="post">
+        <button class="post-btn" type="button" aria-expanded="false">
+          <span class="post-cover" style="display:flex"><span class="cat">Radar de IA · Anthropic</span><span class="big">Teste oculto</span></span>
+          <span class="post-main" style="display:block">
+            <span class="post-meta" style="display:block">29/12/2026 · Leitura de 3 min</span>
+            <h3>Anthropic desliga teste antifraude escondido no Claude Desktop e apaga os dados</h3>
+            <span class="excerpt">O teste rodou de 15 a 27/12 em menos de 10% das contas pessoais, sem aviso; a empresa admite que o código ia além do necessário.</span>
+            <span class="more">Ler o texto <span class="arrow" aria-hidden="true">+</span></span>
+          </span>
+        </button>
+        <div class="post-body" hidden>
+          <blockquote>A Anthropic publicou em 29/12 a explicação oficial de um teste antifraude que rodou no Claude Desktop de 15 a 27/12, alcançando menos de 10% das contas Free, Pro, Max e Ultra — nunca contas Team, Enterprise, de API ou o Claude Code no terminal. O objetivo declarado era identificar contas falsas criadas em massa para revenda. Segundo a empresa, o teste não leu conversas, documentos nem o que foi digitado, e não podia controlar o computador; mas ela admite que o código era mais amplo do que o teste exigia e poderia ter permitido acesso a dados que não foram coletados. O teste foi desligado para todos, os dados coletados estão sendo apagados (salvo exigência legal), código semelhante nos aplicativos de celular também foi desativado e a remoção no desktop vem com a atualização do aplicativo.</blockquote>
+          <p><b>Minha leitura:</b> o problema não foi combater fraude — foi fazer isso em silêncio, com código mais largo que o propósito. Em produto corporativo, confiança é funcionalidade: qualquer coleta nova precisa de aviso antes, escopo mínimo e registro do que foi feito. Quem implanta agente dentro da empresa deveria exigir o mesmo dos fornecedores — e praticar o mesmo com os próprios usuários.</p>
+          <p class="src">Fonte: Anthropic, “Removing a fraud prevention test from Claude”, central de ajuda oficial, atualizada em 29/12/2026 — <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">support.claude.com ↗</a></p>
+        </div>
+      </article>
+
+      <article class="post">
+        <button class="post-btn" type="button" aria-expanded="false">
+          <span class="post-cover dark" style="display:flex"><span class="cat">Radar de IA · xAI</span><span class="big">Beta privado</span></span>
+          <span class="post-main" style="display:block">
+            <span class="post-meta" style="display:block">29/12/2026 · Leitura de 3 min</span>
+            <h3>Grok 4.8 não lançou: o beta é privado, dentro de SpaceX e Tesla</h3>
+            <span class="excerpt">O “beta logo depois do Natal” existe, mas não é público: sem data, sem preço e sem acesso pela API.</span>
+            <span class="more">Ler o texto <span class="arrow" aria-hidden="true">+</span></span>
+          </span>
+        </button>
+        <div class="post-body" hidden>
+          <blockquote>Elon Musk esclareceu no X, na noite de 28/12, que o Grok 4.8 está apenas em teste beta dentro da SpaceX, da Tesla e de parceiros de confiança não nomeados — respondendo a um mercado de previsões que colocava cerca de 90% de chance de lançamento público em 29/12. Não há data pública, identificador de modelo na API, preço nem ficha técnica; o Grok mais novo que qualquer pessoa pode usar continua sendo o 4.7, de setembro. O único número divulgado é o gráfico do próprio Musk, de 27/12, com 56,8 no índice de inteligência da Artificial Analysis contra 34,4 do Grok 4.7 — número autorrelatado, sem avaliação independente publicada.</blockquote>
+          <p><b>Minha leitura:</b> é a continuação do post anterior: promessa de beta não é disponibilidade. Para planejamento de produto, modelo sem acesso, preço e identificador simplesmente não existe — entra na lista de “acompanhar”, não na de “depender”. E benchmark divulgado pelo próprio fabricante, sem teste independente, é peça de marketing até prova em contrário.</p>
+          <p class="src">Fonte: cobertura de terceiros reproduzindo a postagem de Elon Musk no X de 28/12/2026, DEV Community, 29/12/2026 — <a href="https://dev.to/paullovelace/grok-48-is-not-launching-today-beta-stays-inside-spacex-and-tesla-but-musk-claims-568-on-the-45j" target="_blank" rel="noopener noreferrer">dev.to ↗</a></p>
+        </div>
+      </article>
+
+      <article class="post">
+        <button class="post-btn" type="button" aria-expanded="false">
+          <span class="post-cover" style="display:flex"><span class="cat">Radar de IA · OpenAI</span><span class="big">Preview iOS</span></span>
+          <span class="post-main" style="display:block">
+            <span class="post-meta" style="display:block">28/12/2026 · Leitura de 3 min</span>
+            <h3>Codex Cloud mostra o app de iPhone ao vivo, sem Xcode</h3>
+            <span class="excerpt">Dá para descrever o aplicativo, testar a prévia ao lado da conversa e iterar do próprio celular; instalar de verdade ainda exige Mac.</span>
+            <span class="more">Ler o texto <span class="arrow" aria-hidden="true">+</span></span>
+          </span>
+        </button>
+        <div class="post-body" hidden>
+          <blockquote>A OpenAI anunciou em 28/12 que o Codex Cloud, seu agente de programação dentro do ChatGPT, agora constrói aplicativos de iPhone e iPad e mostra uma prévia interativa ao lado da conversa, no computador ou no celular, sem instalar o Xcode. O recurso vale para os planos Plus, Pro e Business com acesso ao Codex Cloud, escolhendo um ambiente na nuvem. A prévia roda no navegador e cobre só parte do SwiftUI; abrir o link não instala nada no aparelho — compilar, assinar e instalar o aplicativo de verdade continua exigindo um Mac com Xcode. Não há prévia para Android nem Apple Watch.</blockquote>
+          <p><b>Minha leitura:</b> o gargalo de prototipar aplicativo móvel deixou de ser a máquina e virou a ideia bem descrita. Para produto, isso encurta o ciclo “descreve, vê, ajusta” para minutos — ótimo para validar fluxo com usuário antes de investir em desenvolvimento. O cuidado é não confundir prévia com produto: o que a prévia não mostra (permissões, loja, aparelho real) continua existindo.</p>
+          <p class="src">Fonte: OpenAI, “Build and preview iPhone apps from your iPhone”, comunidade de desenvolvedores, 28/12/2026 — <a href="https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446" target="_blank" rel="noopener noreferrer">community.openai.com ↗</a></p>
+        </div>
+      </article>
       <article class="post">
         <button class="post-btn" type="button" aria-expanded="false">
           <span class="post-cover dark" style="display:flex"><span class="cat">Radar de IA · xAI</span><span class="big">Grok 4.8</span></span>
